@@ -23,6 +23,6 @@
         "webm": "/projects/quizzical.webm"
     },
     "hue": 32,
-    "featured": true,
+    "featured": false,
     "order": 3
 }

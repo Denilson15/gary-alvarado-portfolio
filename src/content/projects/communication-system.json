@@ -21,5 +21,6 @@
     "hue": 172,
     "team": true,
     "featured": true,
-    "order": 2
+    "order": 2,
+    "featuredOrder": 3
 }

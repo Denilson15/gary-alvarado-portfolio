@@ -1,11 +1,10 @@
 # Gary Alvarado: Portfolio
 
-Personal portfolio site in English and Spanish. It's aimed first at recruiters and research faculty, with a separate
-Services page for freelance website clients.
+Personal portfolio site in English and Spanish. It's aimed at recruiters and research faculty.
 
 - **Stack:** [Astro](https://astro.build) with TypeScript, Tailwind CSS v4, and React only for the theme toggle and mobile menu
 - **Languages:** English at `/`, Spanish at `/es/`, using Astro's built-in i18n routing
-- **Hosting:** Netlify, with Netlify Forms for the contact and quote forms
+- **Hosting:** Netlify, with Netlify Forms for the contact form
 
 ## Run it locally
 
@@ -115,7 +114,7 @@ The language toggle and hreflang tags use the route map, so they keep visitors o
 Edit `src/data/site.ts` for your GitHub, LinkedIn, resume link, and the tools listed on the About page.
 
 Your email address is intentionally **not** shown on the site, to keep it away from spam scrapers. Visitors write to
-you through the contact and quote forms, which Netlify forwards to your inbox. Recruiters can also find your email in the resume.
+you through the contact form, which Netlify forwards to your inbox. Recruiters can also find your email in the resume.
 
 `public/resume.pdf` is the public copy of your resume. Its phone number is removed and its location reads "San Francisco
 Bay Area". When you update your resume, export a new PDF without the phone number and replace this file.
@@ -140,7 +139,7 @@ The social preview images (`public/og-en.jpg`, `public/og-es.jpg`) are 1200 × 6
 1. In Netlify: **Add new site → Import an existing project → GitHub** → choose `gary-alvarado-portfolio`.
 2. The build settings come from `netlify.toml` (`npm run build`, publish `dist`, Node 22). Deploy.
 3. **Forms:** go to **Site configuration → Forms** and enable form detection, then redeploy once. Netlify will
-   find the `contact` and `quote` forms in both languages. Under **Forms → Form notifications**, add an
+   find the `contact` form in both languages. Under **Forms → Form notifications**, add an
    email notification so submissions reach your inbox.
 4. Once you know the final URL (a `*.netlify.app` name or a custom domain), update `SITE_URL` in
    `astro.config.mjs` and the `Sitemap:` line in `public/robots.txt`. Canonical URLs, hreflang tags,
@@ -163,6 +162,6 @@ Every push to `main` redeploys the site.
 - [ ] **Check the live links**: none of the live URLs could be load-tested from the build environment
 - [ ] **Tenzies**: add a `liveUrl` if it's deployed, and confirm the description matches the game
 - [ ] **Client permission**: confirm Braulio (Diamond Lens) and your family member are happy to be listed
-- [ ] **Spanish review**: have a native speaker read the project blurbs and the Services page
+- [ ] **Spanish review**: have a native speaker read the project blurbs and the About page
 - [ ] **Site URL**: `astro.config.mjs` and `public/robots.txt` once the domain is set
 - [ ] **Netlify Forms**: turn on form detection and email notifications (this is how messages reach you)

@@ -2,7 +2,7 @@
 import type { Lang } from "@/i18n/config";
 import { getPath } from "@/i18n/routes";
 import { getDictionary, useTranslations } from "@/i18n/utils";
-import { interests } from "@/data/site";
+import { interests, site } from "@/data/site";
 import { getFeaturedProjects } from "@/lib/projects";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Button from "@/components/Button.astro";
@@ -35,7 +35,7 @@ const featured = (await getFeaturedProjects()).slice(0, 3);
                 {t("home.ctaWork")}
                 <Icon name="arrow-right" class="size-4" />
             </Button>
-            <Button href={getPath("services", lang)} variant="secondary">
+            <Button href={site.resume} variant="secondary">
                 {t("home.ctaHire")}
             </Button>
         </div>
@@ -110,12 +110,12 @@ const featured = (await getFeaturedProjects()).slice(0, 3);
                 aria-hidden="true"
             ></div>
             <div>
-                <p class="section-label">03 / {t("nav.services")}</p>
-                <h2 class="mt-4 text-3xl sm:text-4xl">{t("home.servicesTitle")}</h2>
-                <p class="mt-4 leading-relaxed text-ink-muted">{t("home.servicesBody")}</p>
+                <p class="section-label">03 / {t("nav.resume")}</p>
+                <h2 class="mt-4 text-3xl sm:text-4xl">{t("home.nextTitle")}</h2>
+                <p class="mt-4 leading-relaxed text-ink-muted">{t("home.nextBody")}</p>
             </div>
-            <Button href={getPath("services", lang)} class="self-start">
-                {t("home.servicesCta")}
+            <Button href={site.resume} class="self-start">
+                {t("home.nextCta")}
                 <Icon name="arrow-right" class="size-4" />
             </Button>
         </div>

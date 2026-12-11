@@ -1,0 +1,24 @@
+{
+    "title": "Hair Loss Staging with Computer Vision",
+    "summary": {
+        "en": "Two networks read one overhead photo: a ResNet-18 grades hair loss on the Norwood scale and a U-Net maps where scalp shows through.",
+        "es": "Dos redes analizan una sola foto desde arriba: una ResNet-18 clasifica la caída del cabello en la escala de Norwood y una U-Net marca dónde se ve el cuero cabelludo."
+    },
+    "problem": {
+        "en": "Staging hair loss from a photo is subjective, and a single label says nothing about where the thinning is. Our Computer Vision team wanted both a stage and a map from one picture.",
+        "es": "Clasificar la caída del cabello a partir de una foto es subjetivo, y una sola etiqueta no dice dónde está la pérdida. Nuestro equipo de Visión por Computadora quería obtener la etapa y un mapa a partir de una sola imagen."
+    },
+    "solution": {
+        "en": "I built the team's baseline: a fine-tuned ResNet-18 that classifies six Norwood stages, with the training, evaluation, and single-photo prediction scripts. It scored 41.9% exact and 70.5% within one stage on 105 held-out photos (chance is 16.7%). The team built on it with more data to reach 74.3% exact-stage test accuracy, plus a U-Net scalp segmenter (Dice 0.740). A Hugging Face demo is on the way.",
+        "es": "Construí el modelo base del equipo: una ResNet-18 ajustada que clasifica seis etapas de Norwood, junto con los scripts de entrenamiento, evaluación y predicción con una sola foto. Logró 41.9% de aciertos exactos y 70.5% dentro de una etapa en 105 fotos de prueba (el azar da 16.7%). El equipo partió de ese modelo y, con más datos, llegó a 74.3% de precisión exacta en la prueba, además de una U-Net que segmenta el cuero cabelludo (Dice 0.740). Pronto habrá una demo en Hugging Face."
+    },
+    "tags": ["Python", "PyTorch", "ResNet-18", "Computer vision"],
+    "category": "in-progress",
+    "year": 2026,
+    "image": "../../assets/projects/hair-loss-staging.png",
+    "hue": 300,
+    "team": true,
+    "featured": true,
+    "order": 0,
+    "featuredOrder": 1
+}

@@ -45,6 +45,8 @@ const projects = defineCollection({
             team: z.boolean().default(false),
             /** Shown in "Selected work" on the home page. */
             featured: z.boolean().default(false),
+            /** Order among featured projects (home page and top of the Projects page). */
+            featuredOrder: z.number().optional(),
             /** Lower numbers come first within a category. */
             order: z.number(),
             /** Set to false to hide a project without deleting its file. */

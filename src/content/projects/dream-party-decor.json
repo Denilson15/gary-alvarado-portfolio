@@ -9,8 +9,8 @@
         "es": "El negocio necesitaba un solo lugar para mostrar sus arcos de globos, fondos decorativos y artículos de renta, y facilitar las reservaciones sin un servidor propio."
     },
     "solution": {
-        "en": "A static Astro site with services and starting prices, a gallery, a how-it-works section, and an FAQ. Its booking form builds a ready-to-send message with an estimated total that visitors send by text, Instagram DM, or email. Content is edited from simple data files.",
-        "es": "Un sitio estático en Astro con servicios y precios iniciales, galería, una sección de cómo funciona y preguntas frecuentes. Su formulario de reservación arma un mensaje listo para enviar, con un total estimado, que el visitante manda por mensaje de texto, Instagram o correo. El contenido se edita desde archivos de datos sencillos."
+        "en": "A static Astro site with packages and starting prices, a gallery, a how-it-works section, and an FAQ. Its booking form builds a ready-to-send message with an estimated total that visitors send by text, Instagram DM, or email. Content is edited from simple data files.",
+        "es": "Un sitio estático en Astro con paquetes y precios iniciales, galería, una sección de cómo funciona y preguntas frecuentes. Su formulario de reservación arma un mensaje listo para enviar, con un total estimado, que el visitante manda por mensaje de texto, Instagram o correo. El contenido se edita desde archivos de datos sencillos."
     },
     "tags": ["Astro", "Tailwind CSS", "TypeScript", "Netlify"],
     "category": "client",

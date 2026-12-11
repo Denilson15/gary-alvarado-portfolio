@@ -36,6 +36,10 @@ const t = useTranslations(lang);
 const Heading = headingLevel === 2 ? "h2" : "h3";
 const newTab = t("a11y.opensInNewTab");
 const primaryUrl = data.liveUrl ?? data.repoUrl;
+const Media = primaryUrl ? "a" : "div";
+const mediaLink = primaryUrl
+    ? { href: primaryUrl, target: "_blank", rel: "noopener noreferrer", tabindex: "-1" }
+    : {};
 const headingId = `project-${project.id}`;
 const label = String(number).padStart(2, "0");
 // A project with a `video` plays it in place of the screenshot; the image becomes its poster frame.
@@ -52,11 +56,8 @@ const mediaClass =
     aria-labelledby={headingId}
     data-reveal
 >
-    <a
-        href={primaryUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        tabindex="-1"
+    <Media
+        {...mediaLink}
         aria-hidden="true"
         class:list={[
             "relative block aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-surface-muted lg:col-span-7",
@@ -89,7 +90,7 @@ const mediaClass =
         ) : (
             <ProjectPreview title={data.title} hue={data.hue} />
         )}
-    </a>
+    </Media>
 
     <div class:list={["lg:col-span-5", reverse && "lg:order-1"]}>
         <div class="flex items-center gap-4">

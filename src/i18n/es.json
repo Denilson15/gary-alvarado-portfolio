@@ -8,19 +8,15 @@
         },
         "projects": {
             "title": "Proyectos",
-            "description": "Proyectos de Gary Alvarado: herramientas 3D de anatomía, un sistema de chat en Java, apps en React y sitios web para clientes."
+            "description": "Proyectos de Gary Alvarado en visión por computadora, lenguajes de programación, redes y software educativo."
         },
         "about": {
             "title": "Sobre mí",
             "description": "Gary Alvarado estudia la maestría en Computación en UC Davis. Le interesan la IA, la visión por computadora, la robótica y la HCI; fue maestro."
         },
-        "services": {
-            "title": "Diseño web para pequeños negocios",
-            "description": "Sitios web rápidos y bilingües para pequeños negocios y particulares en el Área de la Bahía y Davis: páginas de aterrizaje, sitios y rediseños."
-        },
         "contact": {
             "title": "Contacto",
-            "description": "Escríbale a Gary Alvarado sobre investigación, prácticas profesionales, empleo o un proyecto web."
+            "description": "Contacta a Gary Alvarado sobre investigación, prácticas o puestos en ingeniería de software, IA y visión por computadora."
         },
         "thanks": {
             "title": "Mensaje enviado",
@@ -45,7 +41,6 @@
         "home": "Inicio",
         "projects": "Proyectos",
         "about": "Sobre mí",
-        "services": "Servicios",
         "contact": "Contacto",
         "resume": "CV"
     },
@@ -67,26 +62,23 @@
     },
     "home": {
         "eyebrow": "Maestría en Ciencias de la Computación · UC Davis",
-        "heroTitle": "Desarrollo software que ayuda a las personas",
-        "heroAccent": "a aprender y a cuidar su salud.",
-        "lead": "Soy estudiante de posgrado y trabajo donde la IA, la visión por computadora y la robótica se cruzan con la interacción humano-computadora. Antes de la maestría di clases de computación en preparatoria, y esa experiencia sigue guiando lo que construyo: herramientas claras y accesibles para personas reales.",
-        "ctaWork": "Ver mis proyectos",
-        "ctaHire": "Trabajemos juntos",
+        "heroTitle": "Desarrollo IA y software",
+        "heroAccent": "para la educación y la salud.",
+        "lead": "Soy estudiante de maestría en Ciencias de la Computación en UC Davis y trabajo donde la IA, la visión por computadora y la robótica se cruzan con la interacción humano-computadora. Antes del posgrado enseñé AP Computer Science Principles, y ese salón todavía guía cómo construyo: herramientas claras y accesibles para personas reales.",
+        "ctaWork": "Ver proyectos",
+        "ctaHire": "Currículum",
         "location": "Área de la Bahía de San Francisco y Davis, California",
         "interestsLabel": "Áreas de interés",
         "selectedTitle": "Proyectos destacados",
-        "selectedLead": "Herramientas interactivas para estudiantes, un sistema de comunicación hecho en equipo y aplicaciones pequeñas con las que aprendí a publicar proyectos de principio a fin.",
+        "selectedLead": "Un lenguaje en Rust que protege la privacidad, un modelo de visión por computadora para clasificar la caída del cabello y un sistema de comunicación hecho en equipo.",
         "viewAllProjects": "Ver todos los proyectos",
         "currentlyTitle": "Actualmente",
         "currently": [
             "Maestría en Ciencias de la Computación en UC Davis (otoño de 2026 a junio de 2028)",
             "Desarrollador en el nivel avanzado de AI Collective (AIC) en UC Davis",
-            "Aprendiendo deep learning con PyTorch y aplicándolo a visión por computadora",
-            "Aprendiendo cómo funcionan los lenguajes de programación construyendo con Rust"
+            "Publicando en Hugging Face la demo de nuestro clasificador de caída del cabello",
+            "Invierno de 2027: Ingeniería de Software y Sistemas Operativos (posgrado), además de Redes de Computadoras y El Cerebro Humano y sus Enfermedades"
         ],
-        "servicesTitle": "¿Necesita un sitio web?",
-        "servicesBody": "También diseño sitios web rápidos, accesibles y bilingües para pequeños negocios y particulares.",
-        "servicesCta": "Ver servicios web",
         "statsLabel": "En cifras",
         "stats": [
             {
@@ -98,14 +90,13 @@
                 "label": "grupos a mi cargo como maestro suplente de largo plazo"
             },
             {
-                "value": "70+",
+                "value": "69",
                 "label": "proyectos de alumnos en la galería que creé"
-            },
-            {
-                "value": "2",
-                "label": "sitios web entregados a clientes"
             }
-        ]
+        ],
+        "nextTitle": "Currículum",
+        "nextBody": "Experiencia, cursos y proyectos en una sola página.",
+        "nextCta": "Descargar currículum (PDF)"
     },
     "interests": {
         "softwareEngineering": "Ingeniería de software",
@@ -119,19 +110,21 @@
     "projects": {
         "eyebrow": "Trabajo",
         "title": "Proyectos",
-        "titleAccent": "para estudiantes, clientes y cursos.",
-        "lead": "Primero aparecen los proyectos en línea, para que pueda probarlos antes de revisar el código.",
+        "titleAccent": "en IA, sistemas y educación.",
+        "lead": "Cada proyecto explica qué hace, el problema detrás y lo que construí.",
         "sections": {
             "live": "Proyectos en línea",
             "liveLead": "Se abren en el navegador, sin instalar nada.",
-            "client": "Sitios web para clientes",
-            "clientLead": "Sitios reales para personas reales.",
+            "client": "Sitios web",
+            "clientLead": "Sitios front-end diseñados, construidos y publicados para creadores locales y pequeños negocios.",
             "code": "Código y trabajos académicos",
             "codeLead": "Proyectos que se ejecutan localmente o que muestran mi trabajo en un lenguaje específico.",
             "inProgress": "En desarrollo",
             "inProgressLead": "En lo que estoy trabajando ahora.",
             "more": "Más proyectos",
-            "moreLead": "Trabajos académicos, juegos y proyectos en desarrollo."
+            "moreLead": "Trabajos académicos, juegos y proyectos en desarrollo.",
+            "featured": "Destacados",
+            "featuredLead": "Visión por computadora, lenguajes de programación y redes: el trabajo del que más me gustaría hablar."
         },
         "problem": "Problema",
         "solution": "Solución",
@@ -139,7 +132,7 @@
             "live": "En línea",
             "code": "Código",
             "in-progress": "En desarrollo",
-            "client": "Cliente"
+            "client": "Sitio web"
         },
         "teamProject": "Proyecto en equipo",
         "screenshotAlt": "Captura de pantalla de {title}",
@@ -181,7 +174,7 @@
             "De septiembre de 2024 a julio de 2025 fui maestro suplente de largo plazo de AP Computer Science Principles y Programación de Computadoras en el Distrito Escolar Unificado de Hayward, con más de 130 alumnos en cinco grupos. Varios de mis alumnos aprobaron el examen AP.",
             "Enseñar cambió mi forma de ver el software. Una buena herramienta, como una buena clase, parte de donde está cada persona. Por eso mis proyectos se inclinan hacia las herramientas de estudio y las interfaces claras."
         ],
-        "teachingLink": "Ver la galería que creé con más de 70 proyectos de mis alumnos",
+        "teachingLink": "Ver la galería que creé con 69 proyectos de mis alumnos",
         "experienceTitle": "Experiencia",
         "experience": [
             {
@@ -215,7 +208,7 @@
                 "degree": "Maestría en Ciencias de la Computación",
                 "school": "Universidad de California, Davis",
                 "dates": "Otoño de 2026 a junio de 2028 (prevista)",
-                "details": "Cursos de posgrado: Visión por Computadora, Lenguajes de Programación"
+                "details": "Completados: Visión por Computadora, Lenguajes de Programación · Invierno de 2027: Ingeniería de Software, Sistemas Operativos (posgrado); Redes de Computadoras, El Cerebro Humano y sus Enfermedades (optativas)"
             },
             {
                 "degree": "Cursos avanzados de Ciencias de la Computación",
@@ -242,99 +235,15 @@
         "resumeCta": "Descargar mi CV",
         "contactCta": "Escríbame"
     },
-    "services": {
-        "eyebrow": "Servicios web",
-        "title": "Sitios web para pequeños negocios",
-        "titleAccent": "y particulares.",
-        "lead": "Diseño sitios web rápidos y accesibles que se ven bien en cualquier celular, en inglés, en español o en ambos idiomas. Usted recibe un sitio fácil de actualizar y que le pertenece por completo.",
-        "ctaQuote": "Solicitar cotización",
-        "ctaWork": "Ver trabajos para clientes",
-        "offerTitle": "Qué ofrezco",
-        "offers": [
-            {
-                "title": "Páginas de aterrizaje",
-                "body": "Una sola página enfocada en un lanzamiento, un evento o un servicio nuevo, pensada para convertir visitas en llamadas y mensajes."
-            },
-            {
-                "title": "Sitios para pequeños negocios",
-                "body": "Unas cuantas páginas que explican quién es usted, qué ofrece, dónde encontrarlo y cómo contactarlo."
-            },
-            {
-                "title": "Sitios bilingües",
-                "body": "Versiones en inglés y en español redactadas para sonar naturales en cada idioma, con un selector de idioma sencillo."
-            },
-            {
-                "title": "Rediseños",
-                "body": "Una actualización moderna y adaptada a celulares de un sitio existente, que conserva lo que funciona y corrige lo que no."
-            }
-        ],
-        "includedTitle": "Todos los sitios incluyen",
-        "included": [
-            "Diseño adaptable, pensado primero para celulares",
-            "Accesibilidad básica: buen contraste, navegación con teclado y texto alternativo",
-            "Carga rápida y configuración básica para buscadores",
-            "Un formulario de contacto que envía los mensajes a su correo",
-            "Una explicación breve para que pueda hacer cambios sencillos"
-        ],
-        "workTitle": "Trabajos recientes para clientes",
-        "workLead": "Sitios reales para personas reales.",
-        "processTitle": "Cómo trabajamos",
-        "process": [
-            {
-                "title": "Llamada",
-                "body": "Hablamos de su negocio, de sus clientes y de lo que el sitio necesita lograr."
-            },
-            {
-                "title": "Diseño",
-                "body": "Preparo una propuesta de estructura y estilo para que la revise antes de empezar a construir."
-            },
-            {
-                "title": "Desarrollo",
-                "body": "Construyo el sitio, le comparto un enlace de vista previa y hago ajustes según sus comentarios."
-            },
-            {
-                "title": "Lanzamiento",
-                "body": "Conectamos su dominio, publicamos el sitio y le muestro cómo mantenerlo al día."
-            }
-        ],
-        "formTitle": "Solicitar cotización",
-        "formLead": "Cuénteme un poco sobre su proyecto. Le responderé por correo para agendar una llamada breve.",
-        "form": {
-            "name": "Nombre",
-            "email": "Correo electrónico",
-            "business": "Nombre del negocio o proyecto",
-            "businessHint": "Opcional",
-            "type": "¿Qué necesita?",
-            "typeOptions": {
-                "landing": "Página de aterrizaje",
-                "business": "Sitio para pequeño negocio",
-                "bilingual": "Sitio bilingüe",
-                "redesign": "Rediseño de un sitio existente",
-                "other": "Otra cosa"
-            },
-            "language": "Idioma del sitio",
-            "languageOptions": {
-                "en": "Inglés",
-                "es": "Español",
-                "both": "Ambos"
-            },
-            "currentSite": "Sitio web actual, si tiene",
-            "timeline": "Fecha ideal",
-            "timelineHint": "Opcional, por ejemplo \"antes de la apertura en primavera\"",
-            "message": "Cuénteme sobre el proyecto",
-            "submit": "Enviar solicitud"
-        }
-    },
     "contact": {
         "eyebrow": "Contacto",
         "title": "Hablemos.",
-        "lead": "Estoy abierto a colaborar en investigación, a prácticas profesionales y a conversar sobre IA, visión por computadora y HCI. Si se trata de un sitio web, la forma más rápida es el formulario de cotización en la página de Servicios.",
+        "lead": "Estoy abierto a colaboraciones de investigación, prácticas y conversaciones sobre IA, visión por computadora e interacción humano-computadora.",
         "formTitle": "Enviar un mensaje",
         "elsewhereTitle": "En otros sitios",
         "githubLabel": "GitHub",
         "linkedinLabel": "LinkedIn",
         "resumeLabel": "CV (PDF)",
-        "servicesLink": "Ir al formulario de cotización",
         "form": {
             "name": "Nombre",
             "email": "Correo electrónico",
@@ -342,7 +251,6 @@
             "reasonOptions": {
                 "research": "Investigación",
                 "role": "Práctica profesional o empleo",
-                "website": "Proyecto web",
                 "other": "Otro tema"
             },
             "message": "Mensaje",
@@ -373,7 +281,7 @@
         "cta": "Volver al inicio"
     },
     "footer": {
-        "tagline": "Software para el aprendizaje, la salud y las personas que lo usan.",
+        "tagline": "Maestría en Ciencias de la Computación · UC Davis",
         "builtWith": "Hecho con Astro y Tailwind CSS.",
         "rights": "© {year} Gary Alvarado"
     }

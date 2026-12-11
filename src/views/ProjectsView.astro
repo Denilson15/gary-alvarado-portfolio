@@ -2,7 +2,7 @@
 import type { Lang } from "@/i18n/config";
 import { useTranslations } from "@/i18n/utils";
 import { site } from "@/data/site";
-import { getProjectsByCategory } from "@/lib/projects";
+import { getFeaturedProjects, getProjectsByCategory } from "@/lib/projects";
 import { projectList } from "@/lib/seo";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Button from "@/components/Button.astro";
@@ -18,16 +18,24 @@ interface Props {
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 
+const featured = await getFeaturedProjects();
+const notFeatured = (list: Awaited<ReturnType<typeof getProjectsByCategory>>) =>
+    list.filter((project) => !project.data.featured);
 const [live, client, code, inProgress] = await Promise.all([
-    getProjectsByCategory("live"),
-    getProjectsByCategory("client"),
-    getProjectsByCategory("code"),
-    getProjectsByCategory("in-progress"),
+    getProjectsByCategory("live").then(notFeatured),
+    getProjectsByCategory("client").then(notFeatured),
+    getProjectsByCategory("code").then(notFeatured),
+    getProjectsByCategory("in-progress").then(notFeatured),
 ]);
 const more = [...inProgress, ...code];
 const structuredData = [
-    projectList([...live, ...client, ...more], lang, Astro.site ?? new URL(Astro.url.origin)),
+    projectList(
+        [...featured, ...live, ...client, ...more],
+        lang,
+        Astro.site ?? new URL(Astro.url.origin),
+    ),
 ];
+const offset = featured.length;
 ---
 
 <BaseLayout
@@ -44,17 +52,17 @@ const structuredData = [
         lead={t("projects.lead")}
     />
 
-    {live.length > 0 && (
-        <section class="container-page pt-20" aria-labelledby="live-heading">
+    {featured.length > 0 && (
+        <section class="container-page pt-20" aria-labelledby="featured-heading">
             <div class="max-w-2xl" data-reveal>
-                <p class="section-label">01 / {t("projects.sections.live")}</p>
-                <h2 id="live-heading" class="mt-4 text-4xl sm:text-5xl">
-                    {t("projects.sections.live")}
+                <p class="section-label">01 / {t("projects.sections.featured")}</p>
+                <h2 id="featured-heading" class="mt-4 text-4xl sm:text-5xl">
+                    {t("projects.sections.featured")}
                 </h2>
-                <p class="mt-4 text-lg text-ink-muted">{t("projects.sections.liveLead")}</p>
+                <p class="mt-4 text-lg text-ink-muted">{t("projects.sections.featuredLead")}</p>
             </div>
             <div class="mt-6">
-                {live.map((project, index) => (
+                {featured.map((project, index) => (
                     <CaseStudyRow
                         project={project}
                         lang={lang}
@@ -67,10 +75,32 @@ const structuredData = [
         </section>
     )}
 
+    {live.length > 0 && (
+        <section class="container-page pt-16" aria-labelledby="live-heading">
+            <div class="max-w-2xl" data-reveal>
+                <p class="section-label">02 / {t("projects.sections.live")}</p>
+                <h2 id="live-heading" class="mt-4 text-4xl sm:text-5xl">
+                    {t("projects.sections.live")}
+                </h2>
+                <p class="mt-4 text-lg text-ink-muted">{t("projects.sections.liveLead")}</p>
+            </div>
+            <div class="mt-6">
+                {live.map((project, index) => (
+                    <CaseStudyRow
+                        project={project}
+                        lang={lang}
+                        number={offset + index + 1}
+                        reverse={(offset + index) % 2 === 1}
+                    />
+                ))}
+            </div>
+        </section>
+    )}
+
     {client.length > 0 && (
         <section class="container-page pt-16" aria-labelledby="client-heading">
             <div class="max-w-2xl" data-reveal>
-                <p class="section-label">02 / {t("projects.sections.client")}</p>
+                <p class="section-label">03 / {t("projects.sections.client")}</p>
                 <h2 id="client-heading" class="mt-4 text-4xl sm:text-5xl">
                     {t("projects.sections.client")}
                 </h2>
@@ -81,8 +111,8 @@ const structuredData = [
                     <CaseStudyRow
                         project={project}
                         lang={lang}
-                        number={live.length + index + 1}
-                        reverse={(live.length + index) % 2 === 1}
+                        number={offset + live.length + index + 1}
+                        reverse={(offset + live.length + index) % 2 === 1}
                     />
                 ))}
             </div>
@@ -92,14 +122,18 @@ const structuredData = [
     {more.length > 0 && (
         <section class="container-page pt-16" aria-labelledby="more-work-heading">
             <div class="max-w-2xl" data-reveal>
-                <p class="section-label">03 / {t("projects.sections.more")}</p>
+                <p class="section-label">04 / {t("projects.sections.more")}</p>
                 <h2 id="more-work-heading" class="mt-4 text-4xl sm:text-5xl">
                     {t("projects.sections.more")}
                 </h2>
                 <p class="mt-4 text-lg text-ink-muted">{t("projects.sections.moreLead")}</p>
             </div>
             <div class="mt-10">
-                <ProjectIndex projects={more} lang={lang} start={live.length + client.length + 1} />
+                <ProjectIndex
+                    projects={more}
+                    lang={lang}
+                    start={offset + live.length + client.length + 1}
+                />
             </div>
         </section>
     )}

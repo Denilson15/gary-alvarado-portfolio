@@ -8,19 +8,15 @@
         },
         "projects": {
             "title": "Projects",
-            "description": "Live projects, client websites, and coursework by Gary Alvarado, from 3D anatomy study tools to a multi-user Java chat system."
+            "description": "Projects by Gary Alvarado in computer vision, programming languages, networking, and educational software."
         },
         "about": {
             "title": "About",
             "description": "Gary Alvarado is a UC Davis MS Computer Science student focused on AI, computer vision, robotics, and HCI, and a former AP CS high school teacher."
         },
-        "services": {
-            "title": "Web design for small businesses",
-            "description": "Custom, fast, bilingual websites for small businesses and individuals in the Bay Area and Davis: landing pages, small business sites, and redesigns."
-        },
         "contact": {
             "title": "Contact",
-            "description": "Get in touch with Gary Alvarado about research, internships, roles, or a website project."
+            "description": "Contact Gary Alvarado about research, internships, or roles in software engineering, AI, and computer vision."
         },
         "thanks": {
             "title": "Message sent",
@@ -45,7 +41,6 @@
         "home": "Home",
         "projects": "Projects",
         "about": "About",
-        "services": "Services",
         "contact": "Contact",
         "resume": "Resume"
     },
@@ -67,26 +62,23 @@
     },
     "home": {
         "eyebrow": "MS Computer Science · UC Davis",
-        "heroTitle": "I build software that helps people",
-        "heroAccent": "learn and stay healthy.",
-        "lead": "I'm a graduate student working where AI, computer vision, and robotics meet human-computer interaction. Before grad school I taught computer science to high school students, and that classroom still shapes how I build: clear, approachable tools for real people.",
-        "ctaWork": "View my work",
-        "ctaHire": "Hire me",
+        "heroTitle": "Building AI and software",
+        "heroAccent": "for education and health.",
+        "lead": "I'm an MS Computer Science student at UC Davis working where AI, computer vision, and robotics meet human-computer interaction. Before grad school I taught AP Computer Science Principles, and that classroom still shapes how I build: clear, approachable tools for real people.",
+        "ctaWork": "View projects",
+        "ctaHire": "Resume",
         "location": "San Francisco Bay Area & Davis, CA",
         "interestsLabel": "Focus areas",
         "selectedTitle": "Selected work",
-        "selectedLead": "Interactive tools for students, a team-built communication system, and small apps that taught me how to ship.",
+        "selectedLead": "A privacy-enforcing language in Rust, a computer vision model for hair-loss staging, and a team-built communication system.",
         "viewAllProjects": "See all projects",
         "currentlyTitle": "Currently",
         "currently": [
             "MS in Computer Science at UC Davis (Fall 2026 to June 2028)",
             "Developer on the Advanced Track at AI Collective (AIC) at UC Davis",
-            "Learning deep learning with PyTorch and applying it to computer vision",
-            "Learning how programming languages work by building with Rust"
+            "Deploying our hair-loss staging demo to Hugging Face",
+            "Winter 2027: Software Engineering and Operating Systems (graduate), plus Computer Networks and The Human Brain and Disease"
         ],
-        "servicesTitle": "Need a website?",
-        "servicesBody": "I also build fast, accessible, bilingual websites for small businesses and individuals.",
-        "servicesCta": "See web services",
         "statsLabel": "By the numbers",
         "stats": [
             {
@@ -98,14 +90,13 @@
                 "label": "class sections led as a long-term substitute"
             },
             {
-                "value": "70+",
+                "value": "69",
                 "label": "student projects in the showcase I built"
-            },
-            {
-                "value": "2",
-                "label": "client websites shipped"
             }
-        ]
+        ],
+        "nextTitle": "Resume",
+        "nextBody": "Experience, coursework, and projects on one page.",
+        "nextCta": "Download resume (PDF)"
     },
     "interests": {
         "softwareEngineering": "Software engineering",
@@ -119,19 +110,21 @@
     "projects": {
         "eyebrow": "Work",
         "title": "Projects",
-        "titleAccent": "for students, clients, and classes.",
-        "lead": "Live projects come first, so you can try them before reading the code.",
+        "titleAccent": "in AI, systems, and education.",
+        "lead": "Each project lists what it does, the problem behind it, and what I built.",
         "sections": {
             "live": "Live projects",
             "liveLead": "Open them in your browser, no install needed.",
-            "client": "Client websites",
-            "clientLead": "Real sites built for real people.",
+            "client": "Websites",
+            "clientLead": "Front-end sites designed, built, and deployed for local creators and small businesses.",
             "code": "Code & coursework",
             "codeLead": "Projects that run locally or show my work in a specific language.",
             "inProgress": "In progress",
             "inProgressLead": "What I'm building right now.",
             "more": "More work",
-            "moreLead": "Coursework, games, and projects still in progress."
+            "moreLead": "Coursework, games, and projects still in progress.",
+            "featured": "Featured",
+            "featuredLead": "Computer vision, programming languages, and networking: the work I'd most like to talk about."
         },
         "problem": "Problem",
         "solution": "Solution",
@@ -139,7 +132,7 @@
             "live": "Live",
             "code": "Code",
             "in-progress": "In progress",
-            "client": "Client"
+            "client": "Website"
         },
         "teamProject": "Team project",
         "screenshotAlt": "Screenshot of {title}",
@@ -181,7 +174,7 @@
             "From September 2024 to July 2025 I was the long-term substitute for AP Computer Science Principles and Computer Programming in the Hayward Unified School District, teaching 130+ students across five sections. Several of my students passed the AP exam.",
             "Teaching changed how I think about software. A good tool, like a good lesson, meets people where they are. That's why my projects lean toward study tools and clear interfaces."
         ],
-        "teachingLink": "See the showcase of 70+ student projects I built",
+        "teachingLink": "See the showcase of 69 student projects I built",
         "experienceTitle": "Experience",
         "experience": [
             {
@@ -215,7 +208,7 @@
                 "degree": "M.S. Computer Science",
                 "school": "University of California, Davis",
                 "dates": "Fall 2026 to June 2028 (expected)",
-                "details": "Graduate coursework: Computer Vision, Programming Languages"
+                "details": "Completed: Computer Vision, Programming Languages · Winter 2027: Software Engineering, Operating Systems (graduate); Computer Networks, The Human Brain and Disease (electives)"
             },
             {
                 "degree": "Upper-division Computer Science coursework",
@@ -242,99 +235,15 @@
         "resumeCta": "Download my resume",
         "contactCta": "Get in touch"
     },
-    "services": {
-        "eyebrow": "Web services",
-        "title": "Websites for small businesses",
-        "titleAccent": "and individuals.",
-        "lead": "I build fast, accessible websites that look good on every phone, in English, Spanish, or both. You get a site that's easy to update and fully yours.",
-        "ctaQuote": "Request a quote",
-        "ctaWork": "See client work",
-        "offerTitle": "What I offer",
-        "offers": [
-            {
-                "title": "Landing pages",
-                "body": "A single, focused page for a launch, an event, or a new service, built to turn visitors into calls and messages."
-            },
-            {
-                "title": "Small business websites",
-                "body": "A few pages that cover who you are, what you offer, where to find you, and how to reach you."
-            },
-            {
-                "title": "Bilingual websites",
-                "body": "English and Spanish versions written to sound natural in each language, with a simple language switch."
-            },
-            {
-                "title": "Redesigns",
-                "body": "A modern, mobile-friendly refresh of an existing site that keeps what works and fixes what doesn't."
-            }
-        ],
-        "includedTitle": "Every site includes",
-        "included": [
-            "Mobile-first, responsive design",
-            "Accessibility basics: readable contrast, keyboard navigation, alt text",
-            "Fast loading and basic search engine setup",
-            "A contact form that sends messages to your email",
-            "A short walkthrough so you can make simple updates"
-        ],
-        "workTitle": "Recent client work",
-        "workLead": "Real sites for real people.",
-        "processTitle": "How it works",
-        "process": [
-            {
-                "title": "Call",
-                "body": "We talk about your business, your customers, and what the site needs to do."
-            },
-            {
-                "title": "Design",
-                "body": "I put together a layout and style for you to review before any building starts."
-            },
-            {
-                "title": "Build",
-                "body": "I build the site, share a preview link, and make revisions based on your feedback."
-            },
-            {
-                "title": "Launch",
-                "body": "We connect your domain, go live, and I show you how to keep things up to date."
-            }
-        ],
-        "formTitle": "Request a quote",
-        "formLead": "Tell me a bit about your project. I'll follow up by email to set up a short call.",
-        "form": {
-            "name": "Your name",
-            "email": "Email",
-            "business": "Business or project name",
-            "businessHint": "Optional",
-            "type": "What do you need?",
-            "typeOptions": {
-                "landing": "Landing page",
-                "business": "Small business website",
-                "bilingual": "Bilingual website",
-                "redesign": "Redesign of an existing site",
-                "other": "Something else"
-            },
-            "language": "Site language",
-            "languageOptions": {
-                "en": "English",
-                "es": "Spanish",
-                "both": "Both"
-            },
-            "currentSite": "Current website, if any",
-            "timeline": "Ideal timeline",
-            "timelineHint": "Optional, for example \"before our spring opening\"",
-            "message": "Tell me about the project",
-            "submit": "Send request"
-        }
-    },
     "contact": {
         "eyebrow": "Contact",
         "title": "Let's talk.",
-        "lead": "I'm open to research collaborations, internships, and conversations about AI, computer vision, and HCI. For a website project, the quote form on the Services page is the fastest route.",
+        "lead": "I'm open to research collaborations, internships, and conversations about AI, computer vision, and HCI.",
         "formTitle": "Send a message",
         "elsewhereTitle": "Elsewhere",
         "githubLabel": "GitHub",
         "linkedinLabel": "LinkedIn",
         "resumeLabel": "Resume (PDF)",
-        "servicesLink": "Go to the quote form",
         "form": {
             "name": "Your name",
             "email": "Email",
@@ -342,7 +251,6 @@
             "reasonOptions": {
                 "research": "Research",
                 "role": "Internship or job opportunity",
-                "website": "Website project",
                 "other": "Something else"
             },
             "message": "Message",
@@ -373,7 +281,7 @@
         "cta": "Back to home"
     },
     "footer": {
-        "tagline": "Software for learning, health, and the people who use it.",
+        "tagline": "MS Computer Science · UC Davis",
         "builtWith": "Built with Astro and Tailwind CSS.",
         "rights": "© {year} Gary Alvarado"
     }

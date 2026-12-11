@@ -1,12 +1,12 @@
 import type { Lang } from "@/i18n/config";
 import { getPath, type RouteId } from "@/i18n/routes";
-import { localized, useTranslations, type Dictionary } from "@/i18n/utils";
+import { localized, useTranslations } from "@/i18n/utils";
 import { interests, site } from "@/data/site";
 import type { Project } from "@/lib/projects";
 
 /**
  * Schema.org structured data (JSON-LD) helpers. Search engines use these to understand
- * who Gary is, what the services are, and which projects are listed.
+ * who Gary is, and which projects are listed.
  */
 type JsonLd = Record<string, unknown>;
 
@@ -90,26 +90,5 @@ export function projectList(projects: Project[], lang: Lang, base: URL): JsonLd 
                 author: { "@id": `${abs("/", base)}#person` },
             },
         })),
-    };
-}
-
-export function webServices(dict: Dictionary, lang: Lang, base: URL): JsonLd {
-    return {
-        "@type": "Service",
-        serviceType: lang === "es" ? "Diseño y desarrollo web" : "Web design and development",
-        name: dict.meta.services.title,
-        description: dict.meta.services.description,
-        url: abs(getPath("services", lang), base),
-        provider: { "@id": `${abs("/", base)}#person` },
-        areaServed: ["San Francisco Bay Area, CA", "Davis, CA"],
-        availableLanguage: ["English", "Spanish"],
-        hasOfferCatalog: {
-            "@type": "OfferCatalog",
-            name: dict.services.offerTitle,
-            itemListElement: dict.services.offers.map((offer) => ({
-                "@type": "Offer",
-                itemOffered: { "@type": "Service", name: offer.title, description: offer.body },
-            })),
-        },
     };
 }

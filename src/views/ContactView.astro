@@ -1,6 +1,5 @@
 ---
 import type { Lang } from "@/i18n/config";
-import { getPath } from "@/i18n/routes";
 import { getDictionary, useTranslations } from "@/i18n/utils";
 import { site } from "@/data/site";
 import BaseLayout from "@/layouts/BaseLayout.astro";
@@ -137,16 +136,6 @@ const links: {
                     ))}
                 </ul>
             </div>
-            <a
-                href={`${getPath("services", lang)}#quote`}
-                class="group flex items-center justify-between gap-4 rounded-[2rem] bg-accent-soft p-6 font-semibold text-ink sm:p-8"
-            >
-                {t("contact.servicesLink")}
-                <Icon
-                    name="arrow-right"
-                    class="size-5 shrink-0 text-accent-strong transition-transform group-hover:translate-x-1 dark:text-accent"
-                />
-            </a>
         </aside>
     </div>
 </BaseLayout>

@@ -20,5 +20,7 @@ export async function getProjectsByCategory(category: ProjectCategory): Promise<
 }
 
 export async function getFeaturedProjects(): Promise<Project[]> {
-    return (await getProjects()).filter((project) => project.data.featured);
+    return (await getProjects())
+        .filter((project) => project.data.featured)
+        .sort((a, b) => (a.data.featuredOrder ?? 99) - (b.data.featuredOrder ?? 99));
 }

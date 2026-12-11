@@ -1,0 +1,23 @@
+{
+    "title": "Amygdala",
+    "summary": {
+        "en": "A privacy-enforcing programming language in Rust for machine learning on mental health data.",
+        "es": "Un lenguaje de programación en Rust que protege la privacidad al aplicar aprendizaje automático a datos de salud mental."
+    },
+    "problem": {
+        "en": "Mental health records are some of the most sensitive data a person has, and every model trained on them is another chance for that data to leak to someone who shouldn't see it.",
+        "es": "Los expedientes de salud mental son de los datos más sensibles que tiene una persona, y cada modelo entrenado con ellos es una oportunidad más de que esos datos lleguen a quien no debería verlos."
+    },
+    "solution": {
+        "en": "Every dataset carries a label recording whose data it is, who may see it, and the client's research consent, and the labels follow the data through training, prediction, and merges. Built with a partner for our Programming Languages course: I wrote the static analyzer, which catches every leak before the program runs without reading any data, and the PyTorch (tch-rs) backend behind train, refine, and predict. The repository is private.",
+        "es": "Cada conjunto de datos lleva una etiqueta que indica de quién son los datos, quién puede verlos y el consentimiento del cliente para investigación, y esas etiquetas siguen a los datos durante el entrenamiento, la predicción y las combinaciones. Lo construí con un compañero para nuestro curso de Lenguajes de Programación: escribí el analizador estático, que detecta cada fuga antes de ejecutar el programa sin leer los datos, y el backend en PyTorch (tch-rs) detrás de train, refine y predict. El repositorio es privado."
+    },
+    "tags": ["Rust", "PyTorch (tch-rs)", "Static analysis", "Privacy"],
+    "category": "code",
+    "year": 2026,
+    "hue": 340,
+    "team": true,
+    "featured": true,
+    "order": 0,
+    "featuredOrder": 2
+}
